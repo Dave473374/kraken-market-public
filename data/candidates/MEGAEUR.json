@@ -28,13 +28,13 @@
     "source_url": "https://api.kraken.com/0/public/AssetPairs?country_code=SI&aclass_base=currency&execution_venue=international",
     "method": "GET",
     "ok": true,
-    "request_started_at": "2027-01-02T04:12:45.772822Z",
-    "retrieved_at": "2027-01-02T04:12:46.015175Z",
+    "request_started_at": "2027-01-02T11:43:37.497682Z",
+    "retrieved_at": "2027-01-02T11:43:37.723765Z",
     "market_observed_at": null,
     "from_cache": true,
     "http_status": 200,
     "http_metadata": {
-      "Date": "Sat, 02 Jan 2027 04:12:45 GMT",
+      "Date": "Sat, 02 Jan 2027 11:43:37 GMT",
       "Cache-Control": "public, max-age=1, s-maxage=1"
     },
     "http_request_made": true,
@@ -42,41 +42,42 @@
   },
   "ticker": {
     "quality": "APPROXIMATE",
-    "bid": 0.03258,
-    "ask": 0.03264,
-    "last": 0.03264,
-    "mid": 0.03261,
+    "bid": 0.03245,
+    "ask": 0.0325,
+    "last": 0.03251,
+    "mid": 0.032475000000000004,
     "source": {
       "provider": "api.kraken.com",
       "source_url": "https://api.kraken.com/0/public/Ticker",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:17:45.774238Z",
-      "retrieved_at": "2027-01-02T04:17:46.009922Z",
+      "request_started_at": "2027-01-02T11:48:37.501693Z",
+      "retrieved_at": "2027-01-02T11:48:37.558083Z",
       "market_observed_at": null,
       "from_cache": false,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:17:45 GMT",
+        "Date": "Sat, 02 Jan 2027 11:48:37 GMT",
+        "Age": "0",
         "Cache-Control": "public, max-age=2"
       },
       "http_request_made": true,
       "status": "PUBLIC_JSON_ENVELOPE_VALID"
     },
-    "volume_24h_base": 415239.35754,
-    "vwap_24h_quote": 0.033844196,
-    "turnover_24h_quote": 14053.442203497838,
-    "change_since_midnight_utc_pct": -0.6997261940979604,
+    "volume_24h_base": 419024.59734,
+    "vwap_24h_quote": 0.033423977,
+    "turnover_24h_quote": 14005.46850392642,
+    "change_since_midnight_utc_pct": -1.0952236081533506,
     "rolling_24h_price_change_pct": null,
     "timestamp_note": "TICKER_HAS_NO_EXCHANGE_QUOTE_TIMESTAMP"
   },
   "timestamped_spread": {
     "quality": "VERIFIED",
-    "bid": 0.03258,
-    "ask": 0.03264,
-    "mid": 0.03261,
-    "spread_pct": 0.18399264029440202,
-    "observed_at": "2027-01-02T04:17:50.463295Z",
+    "bid": 0.03245,
+    "ask": 0.0325,
+    "mid": 0.032475000000000004,
+    "spread_pct": 0.1539645881447311,
+    "observed_at": "2027-01-02T11:48:41.865493Z",
     "meaning": "DIRECT_L2_SNAPSHOT_ACQUIRED_AT_LOCAL_TIME_NOT_EXCHANGE_CHANGE_TIMESTAMP",
     "same_source_as_depth": true,
     "source": {
@@ -84,13 +85,13 @@
       "source_url": "https://api.kraken.com/0/public/Depth?pair=MEGAEUR&count=100",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:17:50.270999Z",
-      "retrieved_at": "2027-01-02T04:17:50.463295Z",
+      "request_started_at": "2027-01-02T11:48:41.674125Z",
+      "retrieved_at": "2027-01-02T11:48:41.865493Z",
       "market_observed_at": null,
       "from_cache": false,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:17:50 GMT",
+        "Date": "Sat, 02 Jan 2027 11:48:41 GMT",
         "Cache-Control": "public, max-age=1"
       },
       "http_request_made": true,
@@ -104,113 +105,123 @@
       "source_url": "https://api.kraken.com/0/public/Depth?pair=MEGAEUR&count=100",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:17:50.270999Z",
-      "retrieved_at": "2027-01-02T04:17:50.463295Z",
+      "request_started_at": "2027-01-02T11:48:41.674125Z",
+      "retrieved_at": "2027-01-02T11:48:41.865493Z",
       "market_observed_at": null,
       "from_cache": false,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:17:50 GMT",
+        "Date": "Sat, 02 Jan 2027 11:48:41 GMT",
         "Cache-Control": "public, max-age=1"
       },
       "http_request_made": true,
       "status": "PUBLIC_JSON_ENVELOPE_VALID"
     },
-    "best_bid": 0.03258,
-    "best_ask": 0.03264,
-    "mid": 0.03261,
-    "spread_pct": 0.18399264029440202,
+    "best_bid": 0.03245,
+    "best_ask": 0.0325,
+    "mid": 0.032475000000000004,
+    "spread_pct": 0.1539645881447311,
     "band_pct": 0.5,
     "depth_each_side": {
       "bids": {
-        "notional_quote_lower_bound": 4660.2873008,
+        "notional_quote_lower_bound": 4588.87495392,
         "band_fully_observed": true
       },
       "asks": {
-        "notional_quote_lower_bound": 1715.74823158,
+        "notional_quote_lower_bound": 1321.8200687,
         "band_fully_observed": true
       }
     },
     "returned_levels": {
-      "bids": 22,
-      "asks": 33
+      "bids": 23,
+      "asks": 36
     },
     "levels": {
       "bids": [
         [
-          0.03258,
-          12094.786,
-          1798863455.0
+          0.03245,
+          24573.507,
+          1798890471.0
         ],
         [
-          0.03257,
-          20094.962,
-          1798863455.0
+          0.03244,
+          7706.353,
+          1798890520.0
         ],
         [
-          0.03254,
-          19129.836,
-          1798863462.0
-        ],
-        [
-          0.03248,
-          45851.863,
-          1798863463.0
-        ],
-        [
-          0.03247,
-          46196.27,
-          1798863459.0
-        ],
-        [
-          0.03238,
-          139.283,
-          1798863468.0
+          0.03241,
+          15426.752,
+          1798890467.0
         ],
         [
           0.03237,
-          72414.779,
-          1798863450.0
+          3776.668,
+          1798890466.0
         ],
         [
           0.03236,
-          74922.545,
-          1798863444.0
+          43858.692,
+          1798890482.0
         ],
         [
-          0.0321,
-          62578.279,
-          1798863453.0
+          0.03235,
+          46366.971,
+          1798890478.0
         ],
         [
-          0.03209,
+          0.03225,
+          139.82,
+          1798890507.0
+        ],
+        [
+          0.03224,
+          43883.319,
+          1798890472.0
+        ],
+        [
+          0.03223,
+          72667.572,
+          1798890478.0
+        ],
+        [
+          0.03191,
+          62902.232,
+          1798890482.0
+        ],
+        [
+          0.0319,
           2500.0,
-          1798863412.0
+          1798890482.0
         ],
         [
-          0.03179,
-          2925.83,
-          1798863450.0
+          0.03166,
+          2937.681,
+          1798890247.0
         ],
         [
-          0.03165,
-          9039.316,
-          1798863450.0
+          0.03154,
+          10530.681,
+          1798890481.0
         ],
         [
-          0.03084,
-          469.85,
-          1798863144.0
+          0.0312,
+          18135.015,
+          1798890482.0
         ],
         [
-          0.03036,
-          477.375,
-          1798850934.0
+          0.03059,
+          473.655,
+          1798890129.0
         ],
         [
-          0.02972,
-          487.553,
-          1798859267.0
+          0.03038,
+          476.929,
+          1798888855.0
+        ],
+        [
+          0.02976,
+          486.865,
+          1798888159.0
         ],
         [
           0.0294,
@@ -218,24 +229,19 @@
           1797561048.0
         ],
         [
-          0.00882,
-          4083.29,
-          1798854218.0
+          0.01189,
+          3028.984,
+          1798880509.0
         ],
         [
-          0.00881,
-          1728.561,
-          1798854217.0
+          0.01188,
+          1281.871,
+          1798880507.0
         ],
         [
-          0.0088,
-          1440.032,
-          1798854215.0
-        ],
-        [
-          0.00677,
-          35086.627,
-          1798860795.0
+          0.01186,
+          1068.489,
+          1798880503.0
         ],
         [
           2e-05,
@@ -250,64 +256,69 @@
       ],
       "asks": [
         [
-          0.03264,
-          24871.432,
-          1798863457.0
+          0.0325,
+          508.34,
+          1798890478.0
         ],
         [
-          0.03265,
-          7656.968,
-          1798863455.0
+          0.03251,
+          20486.578,
+          1798890478.0
+        ],
+        [
+          0.03252,
+          3759.388,
+          1798890466.0
+        ],
+        [
+          0.03254,
+          821.576,
+          1798890467.0
+        ],
+        [
+          0.03256,
+          15058.077,
+          1798890478.0
         ],
         [
           0.03268,
-          962.3,
-          1798863468.0
+          45899.633,
+          1798890466.0
         ],
         [
-          0.0327,
-          19036.597,
-          1798863457.0
+          0.03292,
+          2174.881,
+          1798890469.0
         ],
         [
-          0.03282,
-          45703.84,
-          1798863449.0
+          0.03293,
+          86801.377,
+          1798890466.0
         ],
         [
-          0.03308,
-          88049.551,
-          1798863449.0
+          0.03305,
+          5290.147,
+          1798890482.0
         ],
         [
-          0.03318,
-          2790.147,
-          1798863444.0
+          0.03364,
+          768.038,
+          1798890023.0
         ],
         [
-          0.03325,
-          2500.0,
-          1798863412.0
+          0.03399,
+          768.786,
+          1798890117.0
         ],
         [
-          0.0337,
-          766.834,
-          1798863143.0
-        ],
-        [
-          0.03392,
-          768.441,
-          1798860073.0
-        ],
-        [
-          0.0341,
+          0.03419,
           8468.492,
-          1798860367.0
+          1798887745.0
         ],
         [
-          0.03439,
-          768.538,
-          1798862730.0
+          0.03433,
+          768.786,
+          1798890505.0
         ],
         [
           0.037,
@@ -335,6 +346,11 @@
           1798736343.0
         ],
         [
+          0.04981,
+          60065.014,
+          1798888320.0
+        ],
+        [
           0.05037,
           150.0,
           1798849423.0
@@ -358,6 +374,11 @@
           0.06076,
           250.0,
           1798731950.0
+        ],
+        [
+          0.06194,
+          40043.343,
+          1798888320.0
         ],
         [
           0.069,
@@ -417,7 +438,7 @@
       ]
     },
     "book_level_timestamps_note": "LEVEL_LAST_UPDATE_TIMES_ARE_NOT_SNAPSHOT_TIME",
-    "snapshot_observed_at": "2027-01-02T04:17:50.463295Z",
+    "snapshot_observed_at": "2027-01-02T11:48:41.865493Z",
     "snapshot_time_basis": "LOCAL_ACQUISITION_TIME_NOT_EXCHANGE_EVENT_TIMESTAMP"
   },
   "closed_4h": {
@@ -427,13 +448,13 @@
       "source_url": "https://api.kraken.com/0/public/OHLC?pair=MEGAEUR&interval=240",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:02:56.247508Z",
-      "retrieved_at": "2027-01-02T04:02:56.441324Z",
+      "request_started_at": "2027-01-02T08:03:12.796276Z",
+      "retrieved_at": "2027-01-02T08:03:12.977098Z",
       "market_observed_at": null,
       "from_cache": true,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:02:56 GMT",
+        "Date": "Sat, 02 Jan 2027 08:03:12 GMT",
         "Cache-Control": "public, max-age=2"
       },
       "http_request_made": true,
@@ -441,42 +462,42 @@
     },
     "unfinished_final_bar_excluded": true,
     "history_has_gaps": false,
-    "latest_closed_bar_start": "2027-01-02T00:00:00+00:00",
-    "latest_closed_bar_end": "2027-01-02T04:00:00+00:00",
+    "latest_closed_bar_start": "2027-01-02T04:00:00+00:00",
+    "latest_closed_bar_end": "2027-01-02T08:00:00+00:00",
     "closed_24h": {
       "quality": "VERIFIED",
-      "start_unix": 1798776000,
-      "end_unix": 1798862400,
-      "start_at": "2027-01-01T04:00:00+00:00",
-      "end_at": "2027-01-02T04:00:00+00:00",
-      "from_close": 0.03476,
+      "start_unix": 1798790400,
+      "end_unix": 1798876800,
+      "start_at": "2027-01-01T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 0.03479,
       "to_close": 0.03263,
-      "change_pct": -6.127733026467208
+      "change_pct": -6.208680655360743
     },
     "closed_48h": {
       "quality": "VERIFIED",
-      "start_unix": 1798689600,
-      "end_unix": 1798862400,
-      "start_at": "2026-12-31T04:00:00+00:00",
-      "end_at": "2027-01-02T04:00:00+00:00",
-      "from_close": 0.03567,
+      "start_unix": 1798704000,
+      "end_unix": 1798876800,
+      "start_at": "2026-12-31T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 0.03562,
       "to_close": 0.03263,
-      "change_pct": -8.522567984300533
+      "change_pct": -8.394160583941602
     },
     "volume_research": {
       "quality": "VERIFIED",
-      "last_24h_volume_base": 413361.79066,
+      "last_24h_volume_base": 396571.66805,
       "prior_7_block_volumes_base": [
-        171296.46247,
-        161948.24049,
-        692129.14654,
-        274247.55728,
-        84643.18075,
-        71344.60349,
-        197758.72162
+        188022.35457,
+        195129.04113,
+        687176.09638,
+        168149.40475000002,
+        210670.67196,
+        60755.2979,
+        198824.11536
       ],
-      "median_prior_7_blocks_base": 171296.46247,
-      "ratio": 2.413136761259119
+      "median_prior_7_blocks_base": 195129.04113,
+      "ratio": 2.0323559514946505
     },
     "columns": [
       "start_unix",
@@ -489,16 +510,6 @@
       "trades"
     ],
     "recent_closed_rows": [
-      [
-        1797480000,
-        0.03653,
-        0.03654,
-        0.03586,
-        0.03589,
-        0.03626,
-        45268.97798,
-        14.0
-      ],
       [
         1797494400,
         0.0358,
@@ -1448,6 +1459,16 @@
         0.03267,
         85263.55501,
         22.0
+      ],
+      [
+        1798862400,
+        0.0326,
+        0.03276,
+        0.03243,
+        0.03263,
+        0.03263,
+        48429.09399,
+        14.0
       ]
     ]
   },
@@ -1461,13 +1482,13 @@
       "source_url": "https://api.kraken.com/0/public/OHLC?pair=XBTEUR&interval=240",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:02:50.355828Z",
-      "retrieved_at": "2027-01-02T04:02:50.579234Z",
+      "request_started_at": "2027-01-02T08:03:06.908202Z",
+      "retrieved_at": "2027-01-02T08:03:07.088444Z",
       "market_observed_at": null,
       "from_cache": true,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:02:50 GMT",
+        "Date": "Sat, 02 Jan 2027 08:03:07 GMT",
         "Cache-Control": "public, max-age=2"
       },
       "http_request_made": true,
@@ -1475,27 +1496,27 @@
     },
     "closed_24h": {
       "quality": "VERIFIED",
-      "start_unix": 1798776000,
-      "end_unix": 1798862400,
-      "start_at": "2027-01-01T04:00:00+00:00",
-      "end_at": "2027-01-02T04:00:00+00:00",
-      "from_close": 46718.8,
-      "to_close": 44864.9,
-      "change_pct": -3.9682097999092503
+      "start_unix": 1798790400,
+      "end_unix": 1798876800,
+      "start_at": "2027-01-01T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 46890.6,
+      "to_close": 44375.7,
+      "change_pct": -5.363335082084686
     },
     "optional_only": true
   },
   "aggregate_turnover": {
     "quality": "APPROXIMATE",
-    "turnover_24h_eur": 89439.12729522285,
+    "turnover_24h_eur": 84673.7024704525,
     "included_pairs": [
       {
         "pair": "MEGAEUR",
-        "turnover_eur": 14053.442203497838
+        "turnover_eur": 14005.46850392642
       },
       {
         "pair": "MEGAUSD",
-        "turnover_eur": 75385.68509172501
+        "turnover_eur": 70668.23396652608
       }
     ],
     "missing_pairs": [],
@@ -1505,13 +1526,14 @@
       "source_url": "https://api.kraken.com/0/public/Ticker",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:17:45.774238Z",
-      "retrieved_at": "2027-01-02T04:17:46.009922Z",
+      "request_started_at": "2027-01-02T11:48:37.501693Z",
+      "retrieved_at": "2027-01-02T11:48:37.558083Z",
       "market_observed_at": null,
       "from_cache": false,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:17:45 GMT",
+        "Date": "Sat, 02 Jan 2027 11:48:37 GMT",
+        "Age": "0",
         "Cache-Control": "public, max-age=2"
       },
       "http_request_made": true,
@@ -1546,20 +1568,20 @@
       "megaeth": "0x28b7e77f82b25b95953825f1e3ea0e36c1c29861"
     },
     "quote": "EUR",
-    "price": 0.03259241,
-    "observed_unix": 1798863464.0,
+    "price": 0.03244696,
+    "observed_unix": 1798890508.0,
     "source": {
       "provider": "api.coingecko.com",
       "source_url": "https://api.coingecko.com/api/v3/simple/price?ids=aave%2Cbinancecoin%2Cbitcoin%2Cbittensor%2Cchainlink%2Cdogecoin%2Cethereum%2Cgala%2Chyperliquid%2Cinjective-protocol%2Clitecoin%2Cmegaeth%2Cmidnight-3%2Condo-finance%2Cpendle%2Crender-token%2Cshiba-inu%2Csolana%2Csui&vs_currencies=eur&include_last_updated_at=true",
       "method": "GET",
       "ok": true,
-      "request_started_at": "2027-01-02T04:17:47.516487Z",
-      "retrieved_at": "2027-01-02T04:17:47.642902Z",
+      "request_started_at": "2027-01-02T11:48:38.987600Z",
+      "retrieved_at": "2027-01-02T11:48:39.119079Z",
       "market_observed_at": null,
       "from_cache": false,
       "http_status": 200,
       "http_metadata": {
-        "Date": "Sat, 02 Jan 2027 04:17:47 GMT",
+        "Date": "Sat, 02 Jan 2027 11:48:39 GMT",
         "Cache-Control": "max-age=30, public, must-revalidate, s-maxage=60"
       },
       "http_request_made": true,
@@ -1576,9 +1598,9 @@
     "liquid_1pct_pass": true,
     "speculative_2pct_pass": true,
     "provider": "CoinGecko",
-    "kraken_mid_eur": 0.03261,
-    "reference_eur": 0.03259241,
-    "mismatch_pct": 0.05396962053434491,
+    "kraken_mid_eur": 0.032475000000000004,
+    "reference_eur": 0.03244696,
+    "mismatch_pct": 0.08641795718306723,
     "note": "Not a trade approval; identity, current source times and all other gates remain required."
   },
   "fx": {
@@ -1602,7 +1624,7 @@
   "role": "PUBLIC_READ_ONLY_EVIDENCE_TRANSPORT",
   "transport_mode": "DIRECT_KRAKEN_NO_WORKER",
   "schema_note": "LEGACY_WIRE_COMPATIBILITY_NOT_WORKER_IDENTITY",
-  "generated_at": "2027-01-02T04:17:50.464534Z",
+  "generated_at": "2027-01-02T11:48:41.866643Z",
   "contains_account_data": false,
   "automatic_trading": false,
   "private_exchange_api": false,

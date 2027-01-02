@@ -1,0 +1,1398 @@
+{
+  "data_health": "DATA_OK",
+  "pair_metadata": {
+    "pair_key": "PTBEUR",
+    "altname": "PTBEUR",
+    "wsname": "PTB/EUR",
+    "asset": "PTB",
+    "base_code": "PTB",
+    "quote_code": "ZEUR",
+    "base_display": "PTB",
+    "quote_display": "EUR",
+    "aclass_base": "currency",
+    "aclass_quote": "currency",
+    "status": "online",
+    "execution_venue": "international",
+    "country_filter": "SI",
+    "account_specific_eligibility": "NOT_CHECKED",
+    "pair_decimals": 6,
+    "lot_decimals": 5,
+    "cost_decimals": 5,
+    "ordermin_base": "90000",
+    "costmin_quote": "0.45",
+    "tick_size_quote": "0.000001",
+    "fee_tier_and_interface_fees": "UNKNOWN"
+  },
+  "metadata_source": {
+    "provider": "api.kraken.com",
+    "source_url": "https://api.kraken.com/0/public/AssetPairs?country_code=SI&aclass_base=currency&execution_venue=international",
+    "method": "GET",
+    "ok": true,
+    "request_started_at": "2027-01-02T11:43:37.497682Z",
+    "retrieved_at": "2027-01-02T11:43:37.723765Z",
+    "market_observed_at": null,
+    "from_cache": true,
+    "http_status": 200,
+    "http_metadata": {
+      "Date": "Sat, 02 Jan 2027 11:43:37 GMT",
+      "Cache-Control": "public, max-age=1, s-maxage=1"
+    },
+    "http_request_made": true,
+    "status": "PUBLIC_JSON_ENVELOPE_VALID"
+  },
+  "ticker": {
+    "quality": "APPROXIMATE",
+    "bid": 1.9e-05,
+    "ask": 2.1e-05,
+    "last": 2.6e-05,
+    "mid": 1.9999999999999998e-05,
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/Ticker",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T11:48:37.501693Z",
+      "retrieved_at": "2027-01-02T11:48:37.558083Z",
+      "market_observed_at": null,
+      "from_cache": false,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 11:48:37 GMT",
+        "Age": "0",
+        "Cache-Control": "public, max-age=2"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    },
+    "volume_24h_base": 138562.59,
+    "vwap_24h_quote": 2.6e-05,
+    "turnover_24h_quote": 3.6026273399999997,
+    "change_since_midnight_utc_pct": 29.999999999999982,
+    "rolling_24h_price_change_pct": null,
+    "timestamp_note": "TICKER_HAS_NO_EXCHANGE_QUOTE_TIMESTAMP"
+  },
+  "timestamped_spread": {
+    "quality": "VERIFIED",
+    "bid": 1.9e-05,
+    "ask": 2.1e-05,
+    "mid": 1.9999999999999998e-05,
+    "spread_pct": 9.99999999999999,
+    "observed_at": "2027-01-02T11:49:07.793755Z",
+    "meaning": "DIRECT_L2_SNAPSHOT_ACQUIRED_AT_LOCAL_TIME_NOT_EXCHANGE_CHANGE_TIMESTAMP",
+    "same_source_as_depth": true,
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/Depth?pair=PTBEUR&count=100",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T11:49:07.611326Z",
+      "retrieved_at": "2027-01-02T11:49:07.793755Z",
+      "market_observed_at": null,
+      "from_cache": false,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 11:49:07 GMT",
+        "Cache-Control": "public, max-age=1"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    }
+  },
+  "depth": {
+    "quality": "VERIFIED",
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/Depth?pair=PTBEUR&count=100",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T11:49:07.611326Z",
+      "retrieved_at": "2027-01-02T11:49:07.793755Z",
+      "market_observed_at": null,
+      "from_cache": false,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 11:49:07 GMT",
+        "Cache-Control": "public, max-age=1"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    },
+    "best_bid": 1.9e-05,
+    "best_ask": 2.1e-05,
+    "mid": 1.9999999999999998e-05,
+    "spread_pct": 9.99999999999999,
+    "band_pct": 0.5,
+    "depth_each_side": {
+      "bids": {
+        "notional_quote_lower_bound": 0,
+        "band_fully_observed": true
+      },
+      "asks": {
+        "notional_quote_lower_bound": 0,
+        "band_fully_observed": true
+      }
+    },
+    "returned_levels": {
+      "bids": 7,
+      "asks": 15
+    },
+    "levels": {
+      "bids": [
+        [
+          1.9e-05,
+          2465250.407,
+          1798890438.0
+        ],
+        [
+          1.8e-05,
+          15402280.761,
+          1798890537.0
+        ],
+        [
+          1.7e-05,
+          11310537.471,
+          1798890436.0
+        ],
+        [
+          1.6e-05,
+          2784471.376,
+          1798890537.0
+        ],
+        [
+          1.5e-05,
+          18854231.018,
+          1798890530.0
+        ],
+        [
+          2e-06,
+          5230000.0,
+          1798588848.0
+        ],
+        [
+          1e-06,
+          10000000.0,
+          1798884008.0
+        ]
+      ],
+      "asks": [
+        [
+          2.1e-05,
+          454545.0,
+          1798890537.0
+        ],
+        [
+          2.2e-05,
+          2500000.0,
+          1798890442.0
+        ],
+        [
+          2.4e-05,
+          475151.767,
+          1798890436.0
+        ],
+        [
+          2.5e-05,
+          475151.767,
+          1798890436.0
+        ],
+        [
+          2.6e-05,
+          6651568.765,
+          1798890534.0
+        ],
+        [
+          3.2e-05,
+          284491.731,
+          1798819609.0
+        ],
+        [
+          5.7e-05,
+          1043478.261,
+          1796360745.0
+        ],
+        [
+          0.000125,
+          2400000.0,
+          1798890535.0
+        ],
+        [
+          0.000126,
+          2408008.659,
+          1798571077.0
+        ],
+        [
+          0.000192,
+          90000.0,
+          1796475623.0
+        ],
+        [
+          0.000245,
+          138000.0,
+          1793196135.0
+        ],
+        [
+          0.0005,
+          962084.506,
+          1793258214.0
+        ],
+        [
+          0.001919,
+          748473.749,
+          1798889838.0
+        ],
+        [
+          0.199999,
+          343026.531,
+          1798889835.0
+        ],
+        [
+          0.2,
+          9815.263,
+          1768605856.0
+        ]
+      ]
+    },
+    "book_level_timestamps_note": "LEVEL_LAST_UPDATE_TIMES_ARE_NOT_SNAPSHOT_TIME",
+    "snapshot_observed_at": "2027-01-02T11:49:07.793755Z",
+    "snapshot_time_basis": "LOCAL_ACQUISITION_TIME_NOT_EXCHANGE_EVENT_TIMESTAMP"
+  },
+  "closed_4h": {
+    "quality": "VERIFIED",
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/OHLC?pair=PTBEUR&interval=240",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T08:34:12.000444Z",
+      "retrieved_at": "2027-01-02T08:34:12.211240Z",
+      "market_observed_at": null,
+      "from_cache": true,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 08:34:12 GMT",
+        "Cache-Control": "public, max-age=2"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    },
+    "unfinished_final_bar_excluded": true,
+    "history_has_gaps": false,
+    "latest_closed_bar_start": "2027-01-02T04:00:00+00:00",
+    "latest_closed_bar_end": "2027-01-02T08:00:00+00:00",
+    "closed_24h": {
+      "quality": "VERIFIED",
+      "start_unix": 1798790400,
+      "end_unix": 1798876800,
+      "start_at": "2027-01-01T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 2.1e-05,
+      "to_close": 2.6e-05,
+      "change_pct": 23.809523809523814
+    },
+    "closed_48h": {
+      "quality": "VERIFIED",
+      "start_unix": 1798704000,
+      "end_unix": 1798876800,
+      "start_at": "2026-12-31T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 2.2e-05,
+      "to_close": 2.6e-05,
+      "change_pct": 18.181818181818187
+    },
+    "volume_research": {
+      "quality": "VERIFIED",
+      "last_24h_volume_base": 1410575.3982,
+      "prior_7_block_volumes_base": [
+        930735.9306,
+        0.0,
+        10094216.6005,
+        2455489.9580800002,
+        7598543.4955,
+        553991.1699999999,
+        8780220.4368
+      ],
+      "median_prior_7_blocks_base": 2455489.9580800002,
+      "ratio": 0.5744578158661903
+    },
+    "columns": [
+      "start_unix",
+      "open",
+      "high",
+      "low",
+      "close",
+      "vwap",
+      "volume_base",
+      "trades"
+    ],
+    "recent_closed_rows": [
+      [
+        1797494400,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797508800,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797523200,
+        3.6e-05,
+        3.7e-05,
+        3.6e-05,
+        3.7e-05,
+        3.6e-05,
+        3716216.22106,
+        3.0
+      ],
+      [
+        1797537600,
+        3.7e-05,
+        3.7e-05,
+        3.7e-05,
+        3.7e-05,
+        3.7e-05,
+        3280540.34425,
+        3.0
+      ],
+      [
+        1797552000,
+        3.7e-05,
+        3.7e-05,
+        3.7e-05,
+        3.7e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797566400,
+        3.3e-05,
+        3.3e-05,
+        3.3e-05,
+        3.3e-05,
+        3.3e-05,
+        407272.7271,
+        1.0
+      ],
+      [
+        1797580800,
+        3.3e-05,
+        3.3e-05,
+        3.3e-05,
+        3.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797595200,
+        3.8e-05,
+        3.8e-05,
+        3.8e-05,
+        3.8e-05,
+        3.8e-05,
+        135616.62413,
+        1.0
+      ],
+      [
+        1797609600,
+        3.8e-05,
+        3.8e-05,
+        3.8e-05,
+        3.8e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797624000,
+        3.4e-05,
+        3.5e-05,
+        3.1e-05,
+        3.1e-05,
+        3.4e-05,
+        2272487.57143,
+        3.0
+      ],
+      [
+        1797638400,
+        3.1e-05,
+        3.1e-05,
+        3.1e-05,
+        3.1e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797652800,
+        3.1e-05,
+        3.1e-05,
+        3.1e-05,
+        3.1e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797667200,
+        3.3e-05,
+        3.3e-05,
+        3.2e-05,
+        3.3e-05,
+        3.2e-05,
+        6176289.37655,
+        6.0
+      ],
+      [
+        1797681600,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        3.2e-05,
+        347912.31782,
+        3.0
+      ],
+      [
+        1797696000,
+        3.2e-05,
+        3.4e-05,
+        3.1e-05,
+        3.4e-05,
+        3.2e-05,
+        5802846.35927,
+        4.0
+      ],
+      [
+        1797710400,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797724800,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797739200,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797753600,
+        3.1e-05,
+        3.4e-05,
+        3e-05,
+        3.4e-05,
+        3.2e-05,
+        4231772.68641,
+        4.0
+      ],
+      [
+        1797768000,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797782400,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797796800,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797811200,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797825600,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        3.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797840000,
+        3.1e-05,
+        3.1e-05,
+        2.7e-05,
+        2.7e-05,
+        2.8e-05,
+        28342270.94178,
+        30.0
+      ],
+      [
+        1797854400,
+        2.6e-05,
+        2.8e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2872788.36,
+        6.0
+      ],
+      [
+        1797868800,
+        2.4e-05,
+        2.4e-05,
+        2.1e-05,
+        2.1e-05,
+        2.2e-05,
+        1054144.7367,
+        3.0
+      ],
+      [
+        1797883200,
+        2.3e-05,
+        2.5e-05,
+        2.2e-05,
+        2.2e-05,
+        2.3e-05,
+        30816510.90986,
+        18.0
+      ],
+      [
+        1797897600,
+        2e-05,
+        2.3e-05,
+        2e-05,
+        2.3e-05,
+        2.2e-05,
+        1417362.27704,
+        7.0
+      ],
+      [
+        1797912000,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        427234.07,
+        1.0
+      ],
+      [
+        1797926400,
+        2.2e-05,
+        2.3e-05,
+        2.2e-05,
+        2.3e-05,
+        2.2e-05,
+        663638.90758,
+        5.0
+      ],
+      [
+        1797940800,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1797955200,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2177989.75999,
+        3.0
+      ],
+      [
+        1797969600,
+        2.4e-05,
+        2.5e-05,
+        2.3e-05,
+        2.3e-05,
+        2.4e-05,
+        1526128.88535,
+        5.0
+      ],
+      [
+        1797984000,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        256233.0,
+        2.0
+      ],
+      [
+        1797998400,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        136336.0,
+        2.0
+      ],
+      [
+        1798012800,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798027200,
+        2.7e-05,
+        2.7e-05,
+        2.5e-05,
+        2.5e-05,
+        2.6e-05,
+        367676.0,
+        2.0
+      ],
+      [
+        1798041600,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        3143372.93371,
+        5.0
+      ],
+      [
+        1798056000,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798070400,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798084800,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798099200,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798113600,
+        2.4e-05,
+        2.4e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        3143372.92987,
+        6.0
+      ],
+      [
+        1798128000,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798142400,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798156800,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798171200,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798185600,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798200000,
+        2.3e-05,
+        2.3e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        6216535.7068,
+        5.0
+      ],
+      [
+        1798214400,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2178182.73,
+        3.0
+      ],
+      [
+        1798228800,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        385502.0,
+        1.0
+      ],
+      [
+        1798243200,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798257600,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798272000,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        182766.99,
+        1.0
+      ],
+      [
+        1798286400,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798300800,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798315200,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798329600,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798344000,
+        2.5e-05,
+        2.5e-05,
+        2.5e-05,
+        2.5e-05,
+        2.5e-05,
+        371224.18,
+        1.0
+      ],
+      [
+        1798358400,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        318829.7241,
+        1.0
+      ],
+      [
+        1798372800,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798387200,
+        2.5e-05,
+        2.5e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        5192958.7714,
+        7.0
+      ],
+      [
+        1798401600,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798416000,
+        2.4e-05,
+        2.4e-05,
+        2.3e-05,
+        2.4e-05,
+        2.3e-05,
+        2086755.0,
+        3.0
+      ],
+      [
+        1798430400,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798444800,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        257960.0,
+        1.0
+      ],
+      [
+        1798459200,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        1015790.95808,
+        2.0
+      ],
+      [
+        1798473600,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798488000,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798502400,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        2.3e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798516800,
+        2.4e-05,
+        2.5e-05,
+        2.4e-05,
+        2.5e-05,
+        2.4e-05,
+        1181739.0,
+        3.0
+      ],
+      [
+        1798531200,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        2.4e-05,
+        985033.0,
+        2.0
+      ],
+      [
+        1798545600,
+        2.3e-05,
+        2.3e-05,
+        2.1e-05,
+        2.2e-05,
+        2.1e-05,
+        9109183.6005,
+        9.0
+      ],
+      [
+        1798560000,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798574400,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798588800,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798603200,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798617600,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798632000,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798646400,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798660800,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798675200,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798689600,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798704000,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798718400,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798732800,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798747200,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798761600,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        2.2e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798776000,
+        2e-05,
+        2.1e-05,
+        2e-05,
+        2.1e-05,
+        2e-05,
+        930735.9306,
+        2.0
+      ],
+      [
+        1798790400,
+        2.3e-05,
+        2.6e-05,
+        2.3e-05,
+        2.6e-05,
+        2.3e-05,
+        1410575.3982,
+        6.0
+      ],
+      [
+        1798804800,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798819200,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798833600,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798848000,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        1798862400,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        2.6e-05,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "closed_daily": {
+    "quality": "NOT_COLLECTED_OPTIONAL"
+  },
+  "btc_same_period_reference": {
+    "quality": "VERIFIED",
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/OHLC?pair=XBTEUR&interval=240",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T08:03:06.908202Z",
+      "retrieved_at": "2027-01-02T08:03:07.088444Z",
+      "market_observed_at": null,
+      "from_cache": true,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 08:03:07 GMT",
+        "Cache-Control": "public, max-age=2"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    },
+    "closed_24h": {
+      "quality": "VERIFIED",
+      "start_unix": 1798790400,
+      "end_unix": 1798876800,
+      "start_at": "2027-01-01T08:00:00+00:00",
+      "end_at": "2027-01-02T08:00:00+00:00",
+      "from_close": 46890.6,
+      "to_close": 44375.7,
+      "change_pct": -5.363335082084686
+    },
+    "optional_only": true
+  },
+  "aggregate_turnover": {
+    "quality": "APPROXIMATE",
+    "turnover_24h_eur": 1332.4816055189815,
+    "included_pairs": [
+      {
+        "pair": "PTBEUR",
+        "turnover_eur": 3.6026273399999997
+      },
+      {
+        "pair": "PTBUSD",
+        "turnover_eur": 1328.8789781789815
+      }
+    ],
+    "missing_pairs": [],
+    "scope": "SI_INTERNATIONAL_SPOT_EUR_USD_USDC_ONLY_NOT_GLOBAL_EXCHANGE_VOLUME",
+    "source": {
+      "provider": "api.kraken.com",
+      "source_url": "https://api.kraken.com/0/public/Ticker",
+      "method": "GET",
+      "ok": true,
+      "request_started_at": "2027-01-02T11:48:37.501693Z",
+      "retrieved_at": "2027-01-02T11:48:37.558083Z",
+      "market_observed_at": null,
+      "from_cache": false,
+      "http_status": 200,
+      "http_metadata": {
+        "Date": "Sat, 02 Jan 2027 11:48:37 GMT",
+        "Age": "0",
+        "Cache-Control": "public, max-age=2"
+      },
+      "http_request_made": true,
+      "status": "PUBLIC_JSON_ENVELOPE_VALID"
+    }
+  },
+  "independent_reference": {
+    "quality": "MISSING",
+    "reason": "NO_VERIFIED_FRESH_REFERENCE_FOR_EXACT_ASSET",
+    "is_kraken_executable": false,
+    "action_approved": false
+  },
+  "independent_comparison": {
+    "quality": "MISSING",
+    "action_approved": false,
+    "independent_price_only": true,
+    "liquid_1pct_pass": false,
+    "speculative_2pct_pass": false
+  },
+  "fx": {
+    "quality": "VERIFIED",
+    "eur_per_quote_mid": 1.0,
+    "quote_currency": "EUR",
+    "source": null
+  },
+  "same_provider_ticker_depth_mismatch_pct": 0.0,
+  "blocking_data_reasons": [],
+  "not_checked": [
+    "independent provider confirmation",
+    "fundamentals/security",
+    "private portfolio/risk caps",
+    "Convert price/fees",
+    "actual fill"
+  ],
+  "test_notional_is_recommendation": false,
+  "schema": "KRAKEN_PUBLIC_TRANSPORT_V2.0.2",
+  "producer": "CAW_DIRECT_KRAKEN_V1",
+  "role": "PUBLIC_READ_ONLY_EVIDENCE_TRANSPORT",
+  "transport_mode": "DIRECT_KRAKEN_NO_WORKER",
+  "schema_note": "LEGACY_WIRE_COMPATIBILITY_NOT_WORKER_IDENTITY",
+  "generated_at": "2027-01-02T11:49:07.794872Z",
+  "contains_account_data": false,
+  "automatic_trading": false,
+  "private_exchange_api": false,
+  "trade_signal": null,
+  "actionability": "NEVER_AUTHORIZED_BY_DATA_ADAPTER"
+}
